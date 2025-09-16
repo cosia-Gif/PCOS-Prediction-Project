@@ -1,0 +1,4 @@
+Country,Age,BMI,Menstrual Regularity,Hirsutism,Acne Severity,Family History of PCOS,Insulin Resistance,Lifestyle Score,Stress Levels,Urban/Rural,Socioeconomic Status,Awareness of PCOS,Fertility Concerns,Ethnicity,output,timestamp
+
+Ukraine,17,Underweight,Irregular,No,Moderate,No,Yes,7,High,Urban,Middle,Yes,No,Caucasian,Prediction: Negative for Condition (Confidence: 0.11),2025-03-04 11:26:31.194104
+Yemen,17,Obese,Irregular,Yes,Severe,Yes,No,0,High,Urban,Low,Yes,Yes,African,Prediction: Negative for Condition (Confidence: 0.11),2025-03-04 11:28:36.221605

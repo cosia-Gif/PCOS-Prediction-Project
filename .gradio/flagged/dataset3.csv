@@ -1,0 +1,2 @@
+Country,Age,BMI,Menstrual Regularity,Hirsutism (excessive hair growth),Acne Severity,Family History of PCOS,Insulin Resistance,"Lifestyle Score, 1-10",Stress Levels,Urban/Rural,Socioeconomic Status,Awareness of PCOS,Fertility Concerns,Ethnicity,output,timestamp
+Afghanistan,26,Underweight,Regular,Yes,Mild,Yes,Yes,0,Low,Urban,Low,Yes,Yes,African,Prediction: Positive for Condition,2025-03-04 23:32:37.865176
